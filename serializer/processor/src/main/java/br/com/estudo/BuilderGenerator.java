@@ -33,7 +33,7 @@ public class BuilderGenerator {
 
         buildMethod.addStatement("return target");
 
-        return generatedBuilderClass
+        return generatedBuilderClass.addMethod(buildMethod.build())
                 .build();
     }
 
