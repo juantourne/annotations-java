@@ -1,8 +1,8 @@
-package org.example.model;
+package org.example.annotations.annotation.model;
 
-import org.example.annotation.FieldFormatEnum;
-import org.example.annotation.SerializerMethod;
-import org.example.annotation.SerializerType;
+import org.example.annotations.annotation.FieldFormatEnum;
+import org.example.annotations.annotation.SerializerMethod;
+import org.example.annotations.annotation.SerializerType;
 
 @SerializerType(fieldFormat = FieldFormatEnum.PASCAL_CASE, prettify = false)
 public class Person {

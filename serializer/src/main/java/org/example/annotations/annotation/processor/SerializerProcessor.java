@@ -1,7 +1,7 @@
-package org.example.processor;
+package org.example.annotations.annotation.processor;
 
-import org.example.annotation.SerializerMethod;
-import org.example.annotation.SerializerType;
+import org.example.annotations.annotation.SerializerMethod;
+import org.example.annotations.annotation.SerializerType;
 
 import java.lang.reflect.InvocationTargetException;
 import java.util.HashMap;

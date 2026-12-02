@@ -1,4 +1,4 @@
-package org.example.annotation;
+package org.example.annotations.annotation;
 
 import java.lang.annotation.Retention;
 import java.lang.annotation.Target;

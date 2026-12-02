@@ -1,8 +1,8 @@
-package org.example;
+package org.example.annotations.annotation;
 
-import org.example.model.Person;
-import org.example.model.User;
-import org.example.processor.SerializerProcessor;
+import org.example.annotations.annotation.model.Person;
+import org.example.annotations.annotation.model.User;
+import org.example.annotations.annotation.processor.SerializerProcessor;
 
 import java.lang.reflect.InvocationTargetException;
 
